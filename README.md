@@ -17,7 +17,7 @@ in an animated black/orange UI.
 | Embedding Model | `BAAI/bge-small-en-v1.5` (local, free, 384-dim) |
 | Vector Database | **FAISS**, persisted to disk (`faiss_index/`) |
 | Reranker | `cross-encoder/ms-marco-MiniLM-L-6-v2` — two-stage retrieval precision boost |
-| LLM Provider | **Groq API** (free tier) — `llama-3.1-8b-instant` |
+| LLM Provider | **Groq API** (free tier) — `openai/gpt-oss-20b` |
 | Speech-to-Text | Groq Whisper (`whisper-large-v3`) — powers voice input |
 | Conversation Memory | Manual chat-history-aware prompting, persisted in SQLite |
 | Database | SQLite (`docmind.db`) — documents, full chat history, stats |
